@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # DriveNusa — Aplikasi Web Penyewaan Kendaraan
 
 Aplikasi web dinamis dan interaktif untuk **Sistem Informasi Penyewaan Kendaraan** yang dibangun menggunakan **Laravel**, **MySQL**, **Tailwind CSS**, **SweetAlert2**, dan **Chart.js**. Proyek ini dikembangkan untuk memenuhi spesifikasi proyek uji kompetensi Skema Sertifikasi **Pengembang Web (Web Developer) — LSP Universitas Multi Data Palembang (621/UMDP/XI/Q/2022)**.
@@ -162,7 +161,7 @@ Checklist `[x]` menunjukkan fitur yang telah dikonfirmasi melalui tampilan atau 
 **Fitur tambahan**
 - [x] Kelola kendaraan: tambah, edit, hapus, dan ubah status (berdasarkan pengujian pengguna)
 - [x] Dashboard statistik dan grafik ditampilkan
-- [ ] Pemantauan dan penyelesaian peringatan sistem (*system alerts*)
+- [x] Pemantauan dan penyelesaian peringatan sistem (*system alerts*)
 
 ## Spesifikasi Teknis
 
