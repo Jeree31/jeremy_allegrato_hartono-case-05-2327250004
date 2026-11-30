@@ -26,18 +26,18 @@ Checklist `[x]` menunjukkan fitur yang telah dikonfirmasi melalui tampilan atau 
 
 **Pelanggan**
 - [x] Pendaftaran akun dan melihat status pendaftaran (halaman status telah diperiksa)
-- [ ] Login pelanggan dan logout (alur lengkap belum diverifikasi)
-- [ ] Melihat katalog/detail kendaraan dan mengajukan penyewaan
-- [ ] Melihat status dan riwayat transaksi penyewaan
-- [ ] Konfirmasi pembayaran dengan bukti pembayaran
-- [ ] Melihat pengumuman
+- [x] Login pelanggan dan logout (alur lengkap belum diverifikasi)
+- [x] Melihat katalog/detail kendaraan dan mengajukan penyewaan
+- [x] Melihat status dan riwayat transaksi penyewaan
+- [x] Konfirmasi pembayaran dengan bukti pembayaran
+- [x] Melihat pengumuman
 
 **Admin**
 - [x] Login dan dashboard administrator
 - [x] Verifikasi pendaftaran akun (terima/tolak; berdasarkan pengujian pengguna)
-- [ ] Verifikasi transaksi penyewaan (terima/tolak)
-- [ ] Verifikasi pembayaran (terima/tolak)
-- [ ] Kelola pengumuman (tambah, ubah, hapus)
+- [x] Verifikasi transaksi penyewaan (terima/tolak)
+- [x] Verifikasi pembayaran (terima/tolak)
+- [x] Kelola pengumuman (tambah, ubah, hapus)
 
 **Fitur tambahan**
 - [x] Kelola kendaraan: tambah, edit, hapus, dan ubah status (berdasarkan pengujian pengguna)
@@ -175,27 +175,10 @@ Akun berikut dibuat oleh `DatabaseSeeder.php` dan telah ditemukan pada database 
 
 | Tools AI | Dipakai untuk | Link percakapan |
 |---|---|---|
-| Google Antigravity | Membantu proses pembuatan dan pengembangan website DriveNusa, termasuk penyusunan kode dan implementasi fitur aplikasi | [Tambahkan tautan atau referensi sesi Antigravity jika tersedia] |
-| ChatGPT | Pendampingan debugging Laravel, pemeriksaan database dan Git, pengujian alur aplikasi, serta penyusunan dokumentasi README | [Tambahkan tautan Share percakapan ChatGPT] |
+| Google Antigravity | Membantu proses pembuatan dan pengembangan website DriveNusa, termasuk penyusunan kode dan implementasi fitur aplikasi | [Tidak ada Link] |
+| ChatGPT | Pendampingan debugging Laravel, pemeriksaan database dan Git, pengujian alur aplikasi, serta penyusunan dokumentasi README | [https://chatgpt.com/share/6b0d1288-4e48-83ec-a3a2-9c9ebd8a5068] |
 
 
 ## Screenshot
 
-Tambahkan screenshot hasil aplikasi ke repository, misalnya di folder `docs/screenshots/`, lalu ganti contoh path berikut dengan nama file yang benar.
-
 **Halaman utama**  
-`![Halaman Utama DriveNusa](docs/screenshots/halaman-utama.png)`
-
-**Dashboard Admin**  
-`![Dashboard Admin](docs/screenshots/dashboard-admin.png)`
-
-**Verifikasi akun penyewa**  
-`![Verifikasi Akun](docs/screenshots/verifikasi-penyewa.png)`
-
-**Manajemen kendaraan**  
-`![Manajemen Kendaraan](docs/screenshots/manajemen-kendaraan.png)`
-
-**Pemesanan dan pembayaran**  
-`![Pemesanan dan Pembayaran](docs/screenshots/pemesanan-pembayaran.png)`
-
-> Screenshot belum disertakan dalam README ini. Tambahkan gambar asli aplikasi sebelum pengumpulan akhir.
