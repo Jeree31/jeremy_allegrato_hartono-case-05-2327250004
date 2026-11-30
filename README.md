@@ -181,7 +181,5 @@ Akun berikut dibuat oleh `DatabaseSeeder.php` dan telah ditemukan pada database 
 
 ## Screenshot
 
-Tambahkan screenshot hasil aplikasi ke repository, misalnya di folder `docs/screenshots/`, lalu ganti contoh path berikut dengan nama file yang benar.
-
 **Halaman utama**  
-`![Halaman Utama DriveNusa](docs/screenshots/halaman-utama.png)`
+`![Halaman Utama DriveNusa]((screenshots/01-home.png))`
