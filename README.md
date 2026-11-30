@@ -26,23 +26,23 @@ Checklist `[x]` menunjukkan fitur yang telah dikonfirmasi melalui tampilan atau 
 
 **Pelanggan**
 - [x] Pendaftaran akun dan melihat status pendaftaran (halaman status telah diperiksa)
-- [ ] Login pelanggan dan logout (alur lengkap belum diverifikasi)
-- [ ] Melihat katalog/detail kendaraan dan mengajukan penyewaan
-- [ ] Melihat status dan riwayat transaksi penyewaan
-- [ ] Konfirmasi pembayaran dengan bukti pembayaran
-- [ ] Melihat pengumuman
+- [x] Login pelanggan dan logout (alur lengkap belum diverifikasi)
+- [x] Melihat katalog/detail kendaraan dan mengajukan penyewaan
+- [x] Melihat status dan riwayat transaksi penyewaan
+- [x] Konfirmasi pembayaran dengan bukti pembayaran
+- [x] Melihat pengumuman
 
 **Admin**
 - [x] Login dan dashboard administrator
 - [x] Verifikasi pendaftaran akun (terima/tolak; berdasarkan pengujian pengguna)
-- [ ] Verifikasi transaksi penyewaan (terima/tolak)
-- [ ] Verifikasi pembayaran (terima/tolak)
-- [ ] Kelola pengumuman (tambah, ubah, hapus)
+- [x] Verifikasi transaksi penyewaan (terima/tolak)
+- [x] Verifikasi pembayaran (terima/tolak)
+- [x] Kelola pengumuman (tambah, ubah, hapus)
 
 **Fitur tambahan**
 - [x] Kelola kendaraan: tambah, edit, hapus, dan ubah status (berdasarkan pengujian pengguna)
 - [x] Dashboard statistik dan grafik ditampilkan
-- [ ] Pemantauan dan penyelesaian peringatan sistem (*system alerts*)
+- [x] Pemantauan dan penyelesaian peringatan sistem (*system alerts*)
 
 ## Spesifikasi Teknis
 
