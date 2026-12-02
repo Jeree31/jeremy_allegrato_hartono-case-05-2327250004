@@ -24,6 +24,7 @@ class VehicleController extends Controller
         $validated = $request->validate([
             'name' => ['required', 'string', 'max:150'],
             'brand' => ['required', 'string', 'max:100'],
+            'warna' => ['required', 'string', 'max:50'],
             'type' => ['required', 'in:mobil,suv,minibus,motor'],
             'plate_number' => ['required', 'string', 'max:30', 'unique:vehicles,plate_number'],
             'year' => ['required', 'integer', 'min:2000', 'max:2030'],
@@ -50,6 +51,7 @@ class VehicleController extends Controller
         Vehicle::create([
             'name' => $validated['name'],
             'brand' => $validated['brand'],
+            'warna' => $validated['warna'],
             'type' => $validated['type'],
             'plate_number' => strtoupper($validated['plate_number']),
             'year' => $validated['year'],
@@ -76,6 +78,7 @@ class VehicleController extends Controller
         $validated = $request->validate([
             'name' => ['required', 'string', 'max:150'],
             'brand' => ['required', 'string', 'max:100'],
+            'warna' => ['required', 'string', 'max:50'],
             'type' => ['required', 'in:mobil,suv,minibus,motor'],
             'plate_number' => ['required', 'string', 'max:30', 'unique:vehicles,plate_number,' . $vehicle->id],
             'year' => ['required', 'integer', 'min:2000', 'max:2030'],
@@ -92,6 +95,7 @@ class VehicleController extends Controller
         $data = [
             'name' => $validated['name'],
             'brand' => $validated['brand'],
+            'warna' => $validated['warna'],
             'type' => $validated['type'],
             'plate_number' => strtoupper($validated['plate_number']),
             'year' => $validated['year'],

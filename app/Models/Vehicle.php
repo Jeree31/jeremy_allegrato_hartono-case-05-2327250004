@@ -13,6 +13,7 @@ class Vehicle extends Model
     protected $fillable = [
         'name',
         'brand',
+        'warna',
         'type',
         'plate_number',
         'year',

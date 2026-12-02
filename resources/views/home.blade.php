@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'DriveNusa — Penyewaan Kendaraan Terpercaya')
+@section('title', 'DriveNusa â€” Penyewaan Kendaraan Terpercaya')
 
 @section('content')
     {{-- Hero Section with Multimedia Video Showcase --}}
@@ -130,6 +130,7 @@
                                 <div class="flex flex-wrap gap-2 text-xs text-slate-500 mb-4">
                                     <span class="px-2 py-0.5 rounded-md bg-slate-100">{{ $vehicle->transmission }}</span>
                                     <span class="px-2 py-0.5 rounded-md bg-slate-100">{{ $vehicle->capacity }} Kursi</span>
+<span class="px-2 py-0.5 rounded-md bg-slate-100">Warna: {{ $vehicle->warna ?? '-' }}</span>
                                     <span class="px-2 py-0.5 rounded-md bg-slate-100">{{ $vehicle->plate_number }}</span>
                                 </div>
                             </div>

@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'Tambah Kendaraan — Admin')
+@section('title', 'Tambah Kendaraan â€” Admin')
 
 @section('content')
     <div class="max-w-2xl mx-auto bg-white rounded-3xl border border-slate-200 shadow-xs p-8">
@@ -17,6 +17,8 @@
                 <div>
                     <label class="block text-sm font-semibold text-slate-700 mb-1">Merek</label>
                     <input type="text" name="brand" value="{{ old('brand') }}" required class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm">
+                    <label class="block text-sm font-semibold text-slate-700 mb-1">Warna Kendaraan</label>
+                    <input type="text" name="warna" value="{{ old('warna') }}" placeholder="Contoh: Hitam" required class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm">
                 </div>
             </div>
 

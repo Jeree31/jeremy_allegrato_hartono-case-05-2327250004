@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'Kelola Kendaraan — Admin')
+@section('title', 'Kelola Kendaraan â€” Admin')
 
 @section('content')
     <div class="flex items-center justify-between mb-6">
@@ -40,7 +40,7 @@
                             <p class="font-mono text-slate-700 mt-0.5">{{ $vehicle->plate_number }}</p>
                         </td>
                         <td class="px-5 py-4 text-xs text-slate-600">
-                            {{ $vehicle->transmission }} &bull; {{ $vehicle->capacity }} Kursi
+                            {{ $vehicle->transmission }} &bull; {{ $vehicle->capacity }} Kursi &bull; Warna: {{ $vehicle->warna ?? "-" }}
                         </td>
                         <td class="px-5 py-4 font-semibold text-slate-900">Rp {{ number_format($vehicle->price_per_day, 0, ',', '.') }}</td>
                         <td class="px-5 py-4"><x-status-badge :status="$vehicle->status" /></td>
